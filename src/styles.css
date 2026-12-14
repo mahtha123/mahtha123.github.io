@@ -1,0 +1,184 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #0c111a;
+  --color-panel: #121a27;
+  --color-line: #263448;
+  --color-copy: #b7c2d2;
+  --color-heading: #f2f5fb;
+  --color-accent: #a9ceff;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
+
+  body {
+    @apply bg-canvas text-copy antialiased;
+    font-family: system-ui, sans-serif;
+    line-height: 1.65;
+  }
+
+  h1, h2, h3 { @apply text-heading font-semibold; }
+  a, button { -webkit-tap-highlight-color: transparent; }
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+  }
+  ::selection { background: #31537e; color: #fff; }
+}
+
+@layer components {
+  .shell {
+    width: min(100% - clamp(2rem, 8vw, 6rem), 68rem);
+    margin-inline: auto;
+  }
+
+  .skip-link {
+    @apply fixed left-4 z-30 rounded-md bg-accent px-4 py-2 font-semibold text-canvas;
+    top: -5rem;
+  }
+  .skip-link:focus { top: 0.75rem; }
+
+  .site-header {
+    @apply sticky top-0 z-20 border-b border-line bg-canvas;
+  }
+  .header-inner {
+    @apply relative flex min-h-18 items-center justify-between gap-4;
+  }
+  .brand {
+    @apply inline-flex min-w-0 items-center gap-3 text-sm font-semibold text-heading;
+  }
+  .monogram {
+    @apply grid size-9 shrink-0 place-items-center rounded-lg border border-line bg-panel font-mono text-xs text-accent;
+  }
+  .site-nav {
+    @apply hidden items-center gap-5 text-sm md:flex lg:gap-7;
+  }
+  .site-nav a {
+    @apply flex min-h-11 items-center rounded-sm px-1 transition-colors hover:text-accent;
+  }
+  .menu-toggle {
+    @apply grid size-11 shrink-0 place-items-center rounded-lg border border-line text-heading hover:bg-panel md:hidden;
+  }
+
+  .hero {
+    @apply grid items-center gap-10 border-b border-line py-16 md:gap-12 md:py-24;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .eyebrow {
+    @apply mb-5 flex items-center gap-3 font-mono text-sm font-medium tracking-wider text-accent uppercase;
+  }
+  .eyebrow::before {
+    @apply h-px w-6 shrink-0 bg-accent;
+    content: '';
+  }
+  .hero h1 {
+    font-size: clamp(2.7rem, 6.8vw, 5rem);
+    max-width: 11ch;
+    line-height: 1.02;
+    letter-spacing: -0.055em;
+    text-wrap: balance;
+  }
+  .hero-intro {
+    @apply mt-6 max-w-lg text-lg leading-relaxed;
+  }
+  .hero-actions { @apply mt-8; }
+  .button, .icon-link {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border text-sm font-semibold transition-colors;
+  }
+  .button { @apply px-4 py-2.5; }
+  .button svg { @apply shrink-0; }
+  .button-primary {
+    @apply border-transparent bg-accent text-canvas hover:bg-blue-100;
+  }
+  .button-outline, .icon-link {
+    @apply border-line bg-panel text-heading hover:border-accent hover:text-accent;
+  }
+  .icon-link { @apply size-11; }
+  .portrait-frame {
+    @apply relative w-full max-w-68 rounded-2xl border border-line bg-panel p-2 md:max-w-84 md:justify-self-end;
+  }
+  .portrait-frame img { @apply aspect-square w-full rounded-xl object-cover; }
+
+  .content-section {
+    @apply border-b border-line py-12 md:py-16;
+  }
+  .content-section h2 {
+    @apply mb-7 text-3xl tracking-tight md:mb-8 md:text-4xl;
+    line-height: 1.15;
+  }
+  .content-section h3 { @apply text-lg leading-snug; }
+  .about-copy { @apply max-w-3xl space-y-4; }
+
+  .timeline { @apply ml-2 border-l border-line; }
+  .timeline-entry {
+    @apply relative pb-9 pl-6 last:pb-0 md:pl-8;
+  }
+  .timeline-entry::before {
+    @apply absolute top-2 size-2.5 rounded-full bg-accent;
+    left: -0.34375rem;
+    content: '';
+  }
+  .entry-header { @apply flex flex-wrap items-start justify-between gap-x-6 gap-y-1; }
+  .entry-company { @apply mt-1 font-medium text-accent; }
+  .entry-company span { @apply font-normal text-copy; }
+  .date { @apply font-mono text-sm text-copy; }
+  .highlights { @apply mt-4 max-w-3xl list-disc space-y-2 pl-5 marker:text-accent; }
+
+  .panel { @apply rounded-xl border border-line bg-panel; }
+  .accent { @apply shrink-0 text-accent; }
+  .education-grid { @apply grid gap-4 sm:grid-cols-2; }
+  .education-card { @apply flex items-start gap-4 p-5 md:p-6; }
+  .education-card .date { @apply mt-2; }
+  .skills-grid { @apply grid gap-4 sm:grid-cols-2 lg:grid-cols-3; }
+  .skill-card { @apply p-5; }
+  .tags { @apply mt-4 flex flex-wrap gap-2; }
+  .tags li {
+    @apply rounded-md border border-line bg-canvas px-2.5 py-1 text-sm leading-snug text-copy;
+  }
+
+  .project-list { @apply grid gap-4; }
+  .project-card {
+    @apply grid items-start gap-4 p-5 sm:grid-cols-[auto_minmax(0,1fr)] md:p-7 lg:grid-cols-[auto_minmax(0,1fr)_auto];
+  }
+  .project-card .button { @apply justify-self-start sm:col-start-2 lg:col-start-3; }
+  .project-icon {
+    @apply grid size-12 place-items-center rounded-lg border border-line bg-canvas text-accent;
+  }
+  .project-copy p { @apply mt-2 max-w-2xl; }
+
+  .photo-grid { @apply grid gap-4 sm:grid-cols-2 md:grid-cols-3; }
+  .photo-card { @apply overflow-hidden; }
+  .photo-card img { @apply aspect-[6/5] w-full object-cover; }
+  .photo-card figcaption { @apply p-5; }
+  .photo-card figcaption p { @apply mt-2; }
+
+  #contact { @apply border-b-0; }
+  .contact-intro { @apply mb-5; }
+  .contact-links { @apply flex flex-wrap gap-3; }
+  .contact-links a { overflow-wrap: anywhere; }
+  .site-footer { @apply border-t border-line; }
+  .footer-inner { @apply flex min-h-20 flex-wrap items-center justify-between gap-x-6 gap-y-1 py-3 text-sm; }
+  .footer-inner small { @apply text-sm; }
+  .footer-inner a { @apply inline-flex min-h-11 items-center text-accent hover:underline; }
+}
+
+@media (width < 48rem) {
+  .site-nav[data-open="true"] {
+    @apply absolute inset-x-0 top-full flex flex-col items-stretch gap-0 rounded-b-xl border border-line bg-panel p-2 shadow-xl;
+  }
+  .site-nav a { @apply px-3; }
+}
+
+@media (width >= 48rem) {
+  .hero { grid-template-columns: minmax(0, 1.25fr) minmax(14rem, 0.75fr); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0s !important; }
+}
