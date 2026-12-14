@@ -6,12 +6,13 @@ const links = [
   ['About', '#about'],
   ['Experience', '#experience'],
   ['Projects', '#projects'],
-  ['Beyond Coding', '#beyond-coding'],
+  ['Skills', '#skills'],
   ['Contact', '#contact'],
 ]
 
 export function Navigation() {
   const [open, setOpen] = useState(false)
+  const [active, setActive] = useState('')
   const toggle = useRef<HTMLButtonElement>(null)
 
   useEffect(() => {
@@ -23,9 +24,41 @@ export function Navigation() {
     return () => desktop.removeEventListener('change', closeOnDesktop)
   }, [])
 
+  useEffect(() => {
+    const sections = links.flatMap(([, href]) => {
+      const element = document.getElementById(href.slice(1))
+      return element ? [{ href, element }] : []
+    }).reverse()
+    const root = document.documentElement
+    let frame = 0
+
+    const updateActive = () => {
+      frame = 0
+      const offset = Number.parseFloat(getComputedStyle(root).scrollPaddingTop) + 2
+      const current = sections.find(({ element }) => element.getBoundingClientRect().top <= offset)
+      const atBottom = window.scrollY > 0 && window.scrollY + window.innerHeight >= root.scrollHeight - 2
+      setActive(atBottom ? '#contact' : current?.href ?? '')
+    }
+    const scheduleUpdate = () => {
+      if (!frame) frame = window.requestAnimationFrame(updateActive)
+    }
+    const observer = new ResizeObserver(scheduleUpdate)
+    observer.observe(root)
+    window.addEventListener('scroll', scheduleUpdate, { passive: true })
+    scheduleUpdate()
+    return () => {
+      observer.disconnect()
+      window.removeEventListener('scroll', scheduleUpdate)
+      window.cancelAnimationFrame(frame)
+    }
+  }, [])
+
   return (
-    <header className="site-header" onKeyDown={(event) => {
+    <header className="site-header" onBlur={(event) => {
+      if (open && !event.currentTarget.contains(event.relatedTarget)) setOpen(false)
+    }} onKeyDown={(event) => {
       if (open && event.key === 'Escape') {
+        event.preventDefault()
         setOpen(false)
         toggle.current?.focus()
       }
@@ -41,20 +74,21 @@ export function Navigation() {
           className="menu-toggle"
           aria-expanded={open}
           aria-controls="site-navigation"
-          aria-label={open ? 'Close navigation' : 'Open navigation'}
-          onClick={() => setOpen(!open)}
+          onClick={() => setOpen((current) => !current)}
         >
           {open ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
+          <span>Menu</span>
         </button>
         <nav id="site-navigation" className="site-nav" data-open={open} aria-label="Main navigation">
-          {links.map(([label, href]) => (
-            <a href={href} key={href} onClick={() => {
-              if (open) {
+          <ul role="list">
+            {links.map(([label, href]) => (
+              <li key={href}><a href={href} aria-current={active === href ? 'location' : undefined} onClick={(event) => {
+                if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return
                 setOpen(false)
                 document.getElementById(href.slice(1))?.focus({ preventScroll: true })
-              }
-            }}>{label}</a>
-          ))}
+              }}>{label}</a></li>
+            ))}
+          </ul>
         </nav>
       </div>
     </header>

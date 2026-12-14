@@ -1,9 +1,10 @@
 import { GraduationCap } from 'lucide-react'
+import { ExperienceCard } from '../components/ExperienceCard'
 import { Section } from '../components/Section'
-import { Tags } from '../components/Tags'
+import { SkillGroup } from '../components/SkillGroup'
 import { education, experience, profile, skills } from '../content/portfolio'
 
-export function Background() {
+export function AboutAndExperience() {
   return (
     <>
       <Section id="about" title="About Me">
@@ -15,19 +16,22 @@ export function Background() {
         <ol className="timeline" role="list">
           {experience.map((role) => (
             <li className="timeline-entry" key={role.title}>
-              <div className="entry-header">
-                <div>
-                  <h3>{role.title}</h3>
-                  <p className="entry-company">{role.employer} <span>· {role.location}</span></p>
-                </div>
-                <p className="date">{role.dates}</p>
-              </div>
-              <ul className="highlights">
-                {role.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}
-              </ul>
+              <ExperienceCard role={role} />
             </li>
           ))}
         </ol>
+      </Section>
+    </>
+  )
+}
+
+export function SkillsAndEducation() {
+  return (
+    <>
+      <Section id="skills" title="Technical Expertise">
+        <div className="skills-grid">
+          {skills.map((group) => <SkillGroup group={group} key={group.kind} />)}
+        </div>
       </Section>
       <Section id="education" title="Education">
         <ul className="education-grid" role="list">
@@ -42,16 +46,6 @@ export function Background() {
             </li>
           ))}
         </ul>
-      </Section>
-      <Section id="skills" title="Technical Skills">
-        <div className="skills-grid">
-          {skills.map((group) => (
-            <div className="panel skill-card" key={group.category}>
-              <h3>{group.category}</h3>
-              <Tags items={group.items} />
-            </div>
-          ))}
-        </div>
       </Section>
     </>
   )

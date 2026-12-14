@@ -7,6 +7,7 @@
   --color-copy: #b7c2d2;
   --color-heading: #f2f5fb;
   --color-accent: #a9ceff;
+  --color-available: #4ade80;
 }
 
 @layer base {
@@ -24,7 +25,7 @@
 
   h1, h2, h3 { @apply text-heading font-semibold; }
   a, button { -webkit-tap-highlight-color: transparent; }
-  a:focus-visible, button:focus-visible {
+  a:focus-visible, button:focus-visible, summary:focus-visible {
     outline: 2px solid var(--color-accent);
     outline-offset: 4px;
   }
@@ -33,7 +34,7 @@
 
 @layer components {
   .shell {
-    width: min(100% - clamp(2rem, 8vw, 6rem), 68rem);
+    width: min(100% - clamp(2rem, 8vw, 6rem), 70rem);
     margin-inline: auto;
   }
 
@@ -56,37 +57,44 @@
     @apply grid size-9 shrink-0 place-items-center rounded-lg border border-line bg-panel font-mono text-xs text-accent;
   }
   .site-nav {
-    @apply hidden items-center gap-5 text-sm md:flex lg:gap-7;
+    @apply hidden text-sm md:block;
   }
+  .site-nav ul { @apply flex items-center gap-5 lg:gap-7; }
   .site-nav a {
     @apply flex min-h-11 items-center rounded-sm px-1 transition-colors hover:text-accent;
   }
-  .menu-toggle {
-    @apply grid size-11 shrink-0 place-items-center rounded-lg border border-line text-heading hover:bg-panel md:hidden;
+  .site-nav a[aria-current="location"] {
+    @apply text-accent underline decoration-2 underline-offset-8;
   }
+  .menu-toggle {
+    @apply flex min-h-11 shrink-0 items-center gap-2 rounded-lg border border-line px-3 text-sm text-heading hover:bg-panel md:hidden;
+  }
+  .menu-toggle svg { @apply size-5; }
 
   .hero {
     @apply grid items-center gap-10 border-b border-line py-16 md:gap-12 md:py-24;
     grid-template-columns: minmax(0, 1fr);
   }
   .eyebrow {
-    @apply mb-5 flex items-center gap-3 font-mono text-sm font-medium tracking-wider text-accent uppercase;
-  }
-  .eyebrow::before {
-    @apply h-px w-6 shrink-0 bg-accent;
-    content: '';
+    @apply mb-3 font-mono text-sm font-medium tracking-wider text-accent uppercase;
   }
   .hero h1 {
-    font-size: clamp(2.7rem, 6.8vw, 5rem);
-    max-width: 11ch;
+    font-size: clamp(2.5rem, 5.6vw, 4.7rem);
+    max-width: 18ch;
     line-height: 1.02;
     letter-spacing: -0.055em;
     text-wrap: balance;
   }
+  .hero-tagline { @apply mt-4 text-xl font-medium text-heading md:text-2xl; }
   .hero-intro {
-    @apply mt-6 max-w-lg text-lg leading-relaxed;
+    @apply mt-4 max-w-lg leading-relaxed;
   }
   .hero-actions { @apply mt-8; }
+  .hero-availability, .hero-location { @apply flex items-center gap-2 text-sm; }
+  .hero-availability { @apply mb-6; }
+  .hero-location { @apply mt-5; }
+  .hero-location svg { @apply shrink-0 text-accent; }
+  .availability-dot { @apply size-2 shrink-0 rounded-full bg-available; }
   .button, .icon-link {
     @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border text-sm font-semibold transition-colors;
   }
@@ -103,6 +111,11 @@
     @apply relative w-full max-w-68 rounded-2xl border border-line bg-panel p-2 md:max-w-84 md:justify-self-end;
   }
   .portrait-frame img { @apply aspect-square w-full rounded-xl object-cover; }
+
+  .career-highlights { @apply border-b border-line py-6 md:py-8; }
+  .career-highlights ul { @apply grid divide-y divide-line sm:grid-cols-2 sm:divide-x sm:divide-y-0; }
+  .career-highlights li { @apply py-3 text-sm sm:px-5 sm:text-center; }
+  .stat-value { @apply mb-1 text-3xl leading-tight font-semibold tracking-tight text-accent md:text-4xl; }
 
   .content-section {
     @apply border-b border-line py-12 md:py-16;
@@ -124,6 +137,7 @@
     content: '';
   }
   .entry-header { @apply flex flex-wrap items-start justify-between gap-x-6 gap-y-1; }
+  .experience-card { @apply p-4 sm:p-6; }
   .entry-company { @apply mt-1 font-medium text-accent; }
   .entry-company span { @apply font-normal text-copy; }
   .date { @apply font-mono text-sm text-copy; }
@@ -134,26 +148,43 @@
   .education-grid { @apply grid gap-4 sm:grid-cols-2; }
   .education-card { @apply flex items-start gap-4 p-5 md:p-6; }
   .education-card .date { @apply mt-2; }
-  .skills-grid { @apply grid gap-4 sm:grid-cols-2 lg:grid-cols-3; }
-  .skill-card { @apply p-5; }
+  .skills-grid { @apply grid gap-4 md:grid-cols-2; }
+  .skill-card { @apply p-5 md:p-6; }
+  .skill-card h3 { @apply flex items-start gap-3; }
+  .skill-card h3 svg { @apply mt-0.5 shrink-0 text-accent; }
+  .skill-card--core { @apply border-l-4 border-l-accent md:col-span-2; }
+  .content-section .skill-card--core h3 { @apply text-xl text-accent; }
+  .skill-card--exploring { @apply border-dashed bg-canvas md:col-span-2; }
   .tags { @apply mt-4 flex flex-wrap gap-2; }
   .tags li {
     @apply rounded-md border border-line bg-canvas px-2.5 py-1 text-sm leading-snug text-copy;
   }
 
-  .project-list { @apply grid gap-4; }
-  .project-card {
-    @apply grid items-start gap-4 p-5 sm:grid-cols-[auto_minmax(0,1fr)] md:p-7 lg:grid-cols-[auto_minmax(0,1fr)_auto];
+  .project-list { @apply grid items-start gap-5 lg:grid-cols-2; }
+  .project-card { @apply overflow-hidden; }
+  .project-media {
+    @apply grid content-center border-b border-line bg-canvas;
+    min-height: 16rem;
   }
-  .project-card .button { @apply justify-self-start sm:col-start-2 lg:col-start-3; }
-  .project-icon {
-    @apply grid size-12 place-items-center rounded-lg border border-line bg-canvas text-accent;
-  }
-  .project-copy p { @apply mt-2 max-w-2xl; }
+  .project-media img { @apply block h-auto w-full; }
+  .terminal-preview { @apply gap-2 px-4 py-3 sm:px-6; }
+  .terminal-preview figcaption { @apply flex items-center gap-2 text-sm text-copy; }
+  .terminal-preview figcaption svg { @apply shrink-0 text-accent; }
+  .terminal-preview pre { @apply font-mono text-xs leading-snug whitespace-pre-wrap wrap-anywhere text-accent; }
+  .project-copy { @apply p-5 md:p-7; }
+  .project-copy p { @apply mt-2; }
+  .project-details { @apply mt-5 border-y border-line; }
+  .project-details summary { @apply flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 text-sm font-semibold text-heading; }
+  .project-details summary::-webkit-details-marker { display: none; }
+  .project-details[open] summary svg { @apply rotate-180; }
+  .project-details dl { @apply space-y-4 pb-4; }
+  .project-details dt { @apply mb-1 font-semibold text-heading; }
+  .project-details .highlights { @apply mt-1; }
+  .project-actions { @apply mt-5 flex flex-wrap gap-2; }
 
   .photo-grid { @apply grid gap-4 sm:grid-cols-2 md:grid-cols-3; }
   .photo-card { @apply overflow-hidden; }
-  .photo-card img { @apply aspect-[6/5] w-full object-cover; }
+  .photo-card img { @apply aspect-[3/2] w-full object-cover; }
   .photo-card figcaption { @apply p-5; }
   .photo-card figcaption p { @apply mt-2; }
 
@@ -169,8 +200,9 @@
 
 @media (width < 48rem) {
   .site-nav[data-open="true"] {
-    @apply absolute inset-x-0 top-full flex flex-col items-stretch gap-0 rounded-b-xl border border-line bg-panel p-2 shadow-xl;
+    @apply absolute inset-x-0 top-full block max-h-[calc(100dvh-4.5rem)] overflow-auto rounded-b-xl border border-line bg-panel p-2;
   }
+  .site-nav ul { @apply flex-col items-stretch gap-0; }
   .site-nav a { @apply px-3; }
 }
 

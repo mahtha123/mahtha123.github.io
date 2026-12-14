@@ -18,7 +18,7 @@ export function Personal() {
           ))}
         </div>
       </Section>
-      <Section id="contact" title="Contact">
+      <Section id="contact" title="Let's Connect">
         <p className="contact-intro">Get in touch about Java backend roles or to talk about a project.</p>
         <ul className="contact-links" role="list">
           <li><a className="button button-outline" href={`mailto:${profile.email}`}><Mail size={19} aria-hidden="true" />{profile.email}</a></li>

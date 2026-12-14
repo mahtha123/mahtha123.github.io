@@ -1,98 +1,292 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Annots [ 4 0 R 5 0 R 6 0 R ]
+/Contents 7 0 R
+/MediaBox [ 0 0 612 792 ]
+/Parent 2 0 R
+/Resources <<
+/Font 8 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (mailto:thapamahesh13@gmail.com)
->> /Border [ 0 0 0 ] /Rect [ 54 682 181.42 694 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (mailto\072thapamahesh13\100gmail\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 54 682 181.42 694 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 5 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.linkedin.com/in/maheshmagar2000/)
->> /Border [ 0 0 0 ] /Rect [ 195.14 682 232.94 694 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056linkedin\056com\057in\057maheshmagar2000\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 195.14 682 232.94 694 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 6 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/mahtha123)
->> /Border [ 0 0 0 ] /Rect [ 246.66 682 277.78 694 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057mahtha123)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 246.66 682 277.78 694 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 7 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R ] /Contents 11 0 R /MediaBox [ 0 0 612 792 ] /Parent 10 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/Length 4597
 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 54 714 cm
+q
+.07451 .137255 .227451 rg
+BT 1 0 0 1 0 5 Tm /F2 24 Tf 29 TL (Mahesh Thapa Magar) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 696 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 5 Tm /F2 10 Tf 15 TL (Software Engineer | Java Backend Development) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 680 cm
+q
+BT 1 0 0 1 0 4 Tm 14 TL /F1 10 Tf .129412 .168627 .223529 rg (thapamahesh13@gmail.com) Tj (  ) Tj (|) Tj (  ) Tj (LinkedIn) Tj (  ) Tj (|) Tj (  ) Tj (GitHub) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 652 cm
+q
+.12549 .298039 .482353 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Summary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 606 cm
+q
+.129412 .168627 .223529 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Software engineer with two years of experience developing Java and Spring Boot backend services and) Tj T* (enterprise API integrations in banking. Experience includes REST and SOAP services, relational databases,) Tj T* (application security, automated testing, and production support.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 578 cm
+q
+.12549 .298039 .482353 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Professional Experience) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 559 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 5 Tm /F2 10 Tf 15 TL (Infosys \(Client: Bank of America\) | Software Engineer I | Plano, TX | Aug 2025 ? Jul 2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 529 cm
+q
+BT 1 0 0 1 12 18 Tm -10 0 Td 14 TL /F1 10 Tf .129412 .168627 .223529 rg (\177 Led backend development for an alert management application, implementing 12 REST endpoints in an existing) Tj T* 10 0 Td (Java codebase that also supported SOAP services.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 512 cm
+q
+BT 1 0 0 1 12 4 Tm -10 0 Td 14 TL /F1 10 Tf .129412 .168627 .223529 rg (\177 Developed request, business, and persistence layers with Java, Apache Camel, JPA/Hibernate, and IBM DB2.) Tj T* 10 0 Td ET
+Q
+Q
+q
+1 0 0 1 54 481 cm
+q
+BT 1 0 0 1 12 18 Tm -10 0 Td 14 TL /F1 10 Tf .129412 .168627 .223529 rg (\177 Reduced redundant SQL queries and database calls, and covered business logic and failure paths with JUnit) Tj T* 10 0 Td (and Mockito.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 450 cm
+q
+BT 1 0 0 1 12 18 Tm -10 0 Td 14 TL /F1 10 Tf .129412 .168627 .223529 rg (\177 Collaborated with frontend developers on API requirements and supported builds and deployments using) Tj T* 10 0 Td (Maven, Jenkins, JFrog, and Ansible.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 443 cm
+Q
+q
+1 0 0 1 54 425 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 5 Tm /F2 10 Tf 15 TL (Infosys \(Client: Bank of America\) | Junior Java Developer | Addison, TX | Sep 2024 ? Jul 2025) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 395 cm
+q
+BT 1 0 0 1 12 18 Tm -10 0 Td 14 TL /F1 10 Tf .129412 .168627 .223529 rg (\177 Designed and tested two Java and Spring Boot REST endpoints with request validation and structured JSON) Tj T* 10 0 Td (responses.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 364 cm
+q
+BT 1 0 0 1 12 18 Tm -10 0 Td 14 TL /F1 10 Tf .129412 .168627 .223529 rg (\177 Maintained backend services, improved error handling, and implemented authentication and authorization with) Tj T* 10 0 Td (Spring Security.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 333 cm
+q
+BT 1 0 0 1 12 18 Tm -10 0 Td 14 TL /F1 10 Tf .129412 .168627 .223529 rg (\177 Wrote JUnit and Mockito tests and helped troubleshoot production issues and verify deployments, including) Tj T* 10 0 Td (Java 21 compatibility work.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 305 cm
+q
+.12549 .298039 .482353 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Education) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 287 cm
+q
+BT 1 0 0 1 0 4 Tm 14 TL /F2 10 Tf .129412 .168627 .223529 rg (University of the Cumberlands) Tj /F1 10 Tf ( | M.S. Computer Science | Expected Dec 2027) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 270 cm
+q
+BT 1 0 0 1 0 4 Tm 14 TL /F2 10 Tf .129412 .168627 .223529 rg (East Central University) Tj /F1 10 Tf ( | B.S. Computer Science | 2023) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 242 cm
+q
+.12549 .298039 .482353 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Technical Skills) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 224 cm
+q
+BT 1 0 0 1 0 4 Tm 14 TL /F2 10 Tf .129412 .168627 .223529 rg (Languages and backend:) Tj /F1 10 Tf ( Java, SQL, Spring Boot, REST, SOAP, Apache Camel, Apache CXF, JPA/Hibernate) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 207 cm
+q
+BT 1 0 0 1 0 4 Tm 14 TL /F2 10 Tf .129412 .168627 .223529 rg (Databases:) Tj /F1 10 Tf ( IBM DB2, PostgreSQL, MySQL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 190 cm
+q
+BT 1 0 0 1 0 4 Tm 14 TL /F2 10 Tf .129412 .168627 .223529 rg (Security:) Tj /F1 10 Tf ( Spring Security, OAuth 2.0, mTLS, SSO, MFA, PingFederate) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 173 cm
+q
+BT 1 0 0 1 0 4 Tm 14 TL /F2 10 Tf .129412 .168627 .223529 rg (Testing and delivery:) Tj /F1 10 Tf ( JUnit, Mockito, Postman, Insomnia, Git, Maven, Jenkins, JFrog, Ansible, PuTTY, Splunk) Tj T* ET
+Q
+Q
+ 
+
+endstream
 endobj
 8 0 obj
 <<
-/PageMode /UseNone /Pages 10 0 R /Type /Catalog
+/F1 9 0 R
+/F2 10 0 R
 >>
 endobj
 9 0 obj
 <<
-/Author (Mahesh Thapa Magar) /CreationDate (D:20261203115506-06'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261203115506-06'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Mahesh Thapa Magar | Resume) /Trapped /False
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 10 0 obj
 <<
-/Count 1 /Kids [ 7 0 R ] /Type /Pages
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 11 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1735
+/Author (Mahesh Thapa Magar)
+/CreationDate (D\07220261203115506\05506\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261203115506\05506\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Mahesh Thapa Magar \174 Resume)
+/Trapped /False
 >>
-stream
-Gau0C?$#!`'Rf.GgrHe^&hNALI;'iH]4%?UC[Z@,dhcG"N/B/HP"_0:IXFYkJHQU([j<[Q(..beF7)3&p7VR/nD.`?",p\K^[],f&21g0g&],*\;jc(X_Nn-@/rGTJ0]%r[+_'W&GjcI]0-d]cmH[oX/n19lU1&P#]U@;2ZuZZO!OmTkh21Q;(j)!dXo?#AlS^/nQuk-B]IpXmU*uH(gL#pm7QR/&:VZ2*kDoF>aS$]&?\IA"JUJq(t1?r&PZ:S;RjS$E`qHO9OmS+AZ,4j11jp(qMl`>R>]koaWU'Z[/Gp^"mK/b\fhrAb2CKGW4@QJGCRkXb'6"1\Vkh>;#Pfgq)DelL$>^Qh"6/cO6+"d5tGb4HkHVcBTk`sdiC\8k`]o:4lS9MnQAl/7E&o-k>Z::"*J@LhBq5nUb8W5D$d9Lh+NN-koQ6qJpETb6)lc_"lRu6'gn*+Um7$8A<jr0U_"9`5*)Kr0WtZ3W7ELcD)Z9>S=qX8$H4j=E-;U_(sE[O9F;5&^mp8s'3Q9Wp[OVAGaY:\:Y/HK7CsMaG/ns&OLl/SLQi]<V])tPMb&bXZc$\\NCg+:fm#bT,BITR"bYM_Oa6BU6HQT.WkDt@87gLL$A?+l$)F.A\Nm8I"FK'dJ]#=u\*/X*Q.9oBULFO`-TH"t>Bk`;Va>\@It8saQ5Pbo$/l[;Qe_Red?k`Lo6Q^_:VcGRKRWLZ6C`L+,QI$&H8*0W='"SB7pmJT:]ZfU16>F#1N_s/2"uO^"aA.u6@Das&W3rW9GgiR;uhAYXphbs[],k/&l3%q[]I7qW<(/Lgm/0d<+C![puF;UK)\>9D60+V_M8c3nR,[<-;a$>W)79+NGBk92lLiKi"had_h'4.KM.aYpL$*&Spt9l<.Z$iIXXAI_UXJ/ODPYZ%:RWXha@E>R$NR2R$Jqm_E`3-JVVZsMY!0?j$Q-nYAkq1NQP9sbm&-TZ,D'uTT#3ETqH#.A`L+)k"'s5Gq,!m1U9m3+RH`Gn4Uk`SP/(7b,)XF;OD*F@+CLYRAlID.9GdL.Jk$SQ].h";cn"LWA[mgN_=gnf-i`uU\/*`_>$LAg)l):ZT6'<.Y=h"ic(09Vf8_W.@=)b`Nq.D4),2QP\Jn>cF"iIXAoFNf*\!&mLI,.&FTr`b64]&3IB$'gZDAIIVU"7P1.#1B38*Xdcq$XZ5Q^iVR30_Np_?XdSHPhUsS!QU[CS?*h]Eq#t(,7I5hKl.op\M.A0R:_30\?n*]&':Kth2Za>`uhqRj?]-J-g]3;K;*!*8=N9XW])1K'l*q4Y\dU;/_nB<tar)NbKO^#"I8sXOYH>1?J2KgdVbM(FrW7YSN]OAL"(jbeJ,!I8-0;r<#`gPMqUK":+*]i6d7[WMKXJBS<7Ja]9NV;F?nGHFn[Csu3``e#"G?:3Y;/n'`mGdU-3eJfI[\G`cb.K,3.Ys7&WdJiN<aq!S$571e]uJiSSQ"Tu9soOF'Lkq0HQ]M&4aJ>gdNRGd7"\FNIDhL("\U8!BZ2s_N=ea$$>LneA0oLcg983Mk9FT=Td@:BGgGd+F8kF7=mU+'ffjhp3>cZQ6$5q#X&n'MO^fO,=QR@mC6L)gOJ\N2IaXII5<)4TDCtE=XTK+,i,2Yc-'3;jK05_n*^nDH#Lf09#;[^4)beY>-]L^lNkP-N,TTs)C@r:YD=bCA^j3,m2;X5IS-fdEKpK8We:S9L_s:5r4lLW>/*$C8>@bA\WrmIjq?QM!^k2~>endstream
 endobj
 xref
 0 12
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000485 00000 n 
-0000000667 00000 n 
-0000000833 00000 n 
-0000001058 00000 n 
-0000001127 00000 n 
-0000001426 00000 n 
-0000001486 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000361 00000 n 
+0000000534 00000 n 
+0000000740 00000 n 
+0000000921 00000 n 
+0000005570 00000 n 
+0000005612 00000 n 
+0000005719 00000 n 
+0000005832 00000 n 
 trailer
 <<
-/ID 
-[<0dbd74fac5b32fb2554198a3ebc9f1b8><0dbd74fac5b32fb2554198a3ebc9f1b8>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 9 0 R
-/Root 8 0 R
 /Size 12
+/Root 1 0 R
+/Info 11 0 R
+/ID [ <0dbd74fac5b32fb2554198a3ebc9f1b8> <0dbd74fac5b32fb2554198a3ebc9f1b8> ]
 >>
 startxref
-3313
+6171
 %%EOF

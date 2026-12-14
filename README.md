@@ -15,6 +15,7 @@ Open the local URL printed by Vite. Run the same lint and build checks as the de
 
 ```sh
 npm run lint
+npm test
 npm run build
 npm run preview
 ```
@@ -26,13 +27,18 @@ npm run preview
 | To change | Edit |
 | --- | --- |
 | Bio, contact links, work history, education, or skills | `src/content/portfolio.ts` |
-| Featured projects | Add an entry to `projects` in `src/content/portfolio.ts` with a name, description, technologies, and repository URL |
+| Headline, availability, and career highlights | Update `profile` or `careerHighlights` in `src/content/portfolio.ts` |
+| Featured projects | Add a shipped project to `projects` in `src/content/portfolio.ts` with a summary, stack, architecture, engineering decisions, and source URL. Add `demo` only when a public deployment is available. Use a `screenshot` preview with a reviewed WebP, alt text, and dimensions, or a `terminal` preview with a caption and example output. |
 | Photos and captions | Add reviewed WebP files to `src/assets/`, then update the imports, captions, and alt text in `src/content/portfolio.ts` |
 | Resume download | Replace `public/mahesh-thapa-magar-resume.pdf` with a public-safe PDF or update the filename in `src/content/portfolio.ts` |
-| Page title, SEO, and link previews | Edit `index.html` and replace `public/social-preview.jpg` when needed |
+| Page title, SEO, structured data, and link previews | Edit `index.html` and replace `public/social-preview.jpg` when needed |
 | Visual styling | Edit the theme and component styles in `src/styles.css` |
 
 In PowerShell, run `git check-ignore assets-input/resume.pdf` to verify that the source resume stays ignored, and `git diff --cached --name-only` to review files staged for your next commit. Keep originals in `assets-input/`. Export resized photos without EXIF metadata and review the public PDF for private contact data and employer details before replacing it. Keep portrait variants square and gallery exports at 660 × 550, or update the corresponding image dimensions in the section components.
+
+Component tests live in `tests/components.test.mjs` and use Node’s built-in test runner with Vite and React’s static renderer. Pull requests run lint, tests, and a production build through `.github/workflows/validate.yml`. Pages deployment runs separately.
+
+When updating career statistics or work history, verify the figures, official titles and dates, and employer/client relationships against the current resume.
 
 ## Deploy with GitHub Pages
 

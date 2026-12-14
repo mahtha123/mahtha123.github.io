@@ -1,6 +1,7 @@
+import { CareerHighlights } from './components/CareerHighlights'
 import { Navigation } from './components/Navigation'
-import { profile } from './content/portfolio'
-import { Background } from './sections/Background'
+import { careerHighlights, profile } from './content/portfolio'
+import { AboutAndExperience, SkillsAndEducation } from './sections/Background'
 import { Hero } from './sections/Hero'
 import { Personal } from './sections/Personal'
 import { Projects } from './sections/Projects'
@@ -12,8 +13,10 @@ export default function App() {
       <Navigation />
       <main className="shell" id="main-content" tabIndex={-1}>
         <Hero />
-        <Background />
+        <CareerHighlights items={careerHighlights} />
+        <AboutAndExperience />
         <Projects />
+        <SkillsAndEducation />
         <Personal />
       </main>
       <footer className="site-footer">
